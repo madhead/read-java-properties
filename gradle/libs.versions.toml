@@ -1,6 +1,6 @@
 [versions]
 jvm = "25"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 
 [plugins]
 kotlin = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
